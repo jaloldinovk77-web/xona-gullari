@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="uz" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>xonna gullri 🌸 | Xalqaro Hashamatli Gullar Do'koni</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS fayllari -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <!-- Yuqori Banner -->
+    <div class="top-banner">
+        <p>🌸 28 ta davlatdan 100% original va yangi gullar | $80 dan oshgan buyurtmalarga BEPUL yetkazib berish! 🌸</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-seedling"></i>xona  <span>gullari</span></a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="active">Asosiy</a>
+                <a href="#shop">Gullar</a>
+                <a href="#categories">Kategoriyalar</a>
+                <a href="#countries">Davlatlar</a>
+                <a href="#about">Biz Haqimizda</a>
+                <a href="#contact">Aloqa</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn search-toggle-btn" id="searchToggleBtn" title="Qidiruv">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn wishlist-btn" id="wishlistBtn" title="Sevimlilar">
+                    <i class="fa-solid fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" title="Savatcha">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+                <button class="auth-btn" id="authBtn">Kirish</button>
+                <button class="icon-btn theme-toggle" id="themeToggle" title="Rejimni o'zgartirish">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Qidiruv paneli -->
+        <div class="search-bar-container" id="searchBarContainer">
+            <div class="container">
+                <input type="text" id="searchInput" placeholder="Gul nomi, turi yoki davlat bo'yicha qidiring...">
+                <button id="closeSearch"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero-carousel" id="home">
+        <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1920&q=80')">
+            <div class="carousel-content">
+                <span class="sub-title">Yangi Bahoriy Kolleksiya</span>
+                <h1>Niderlandiya lolalari va Atirgullar</h1>
+                <p>Amsterdamning eng sara issiqxonalaridan to'g'ridan-to'g'ri sizning manzilingizga.</p>
+                <a href="#shop" class="btn-pink">Buyurtma Berish <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=1920&q=80')">
+            <div class="carousel-content">
+                <span class="sub-title">Hashamatli Buketlar</span>
+                <h1>Fransuz Nafisligi va Pionlar</h1>
+                <p>Sevikli insoningiz uchun unutilmas hissiyotlar va xushbo'y iforlar.</p>
+                <a href="#shop" class="btn-pink">Kashf Etish <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&q=80')">
+            <div class="carousel-content">
+                <span class="sub-title">Global Yetkazib Berish</span>
+                <h1>28 Ta Davlatdan Saralangan Gullar</h1>
+                <p>Ekvador, Kolumbiya, Keniya va Yaponiyaning eng sara gullari bir joyda.</p>
+                <a href="#shop" class="btn-pink">Ko'rish <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <button class="carousel-btn prev-btn" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- KATEGORIYALAR -->
+    <section class="section categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Gul Kategoriyalari</h2>
+                <p>Har qanday bayram va kayfiyat uchun mos bo'lgan gullar</p>
+            </div>
+            <div class="categories-grid" id="categoriesGrid"></div>
+        </div>
+    </section>
+
+    <!-- GULLAR DO'KONI (SHOP) -->
+    <section class="section shop-section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2>Xalqaro Gul Kolleksiyasi</h2>
+                <p>120 dan ortiq 100% original va xushbo'y gullar</p>
+            </div>
+
+            <!-- Filtr va Saralash Paneli -->
+            <div class="filter-sort-bar">
+                <div class="filter-group">
+                    <select id="countryFilter">
+                        <option value="all">Barcha Davlatlar (28+)</option>
+                    </select>
+                    <select id="categoryFilter">
+                        <option value="all">Barcha Kategoriyalar</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all">Narx Bo'yicha</option>
+                        <option value="0-30">$0 - $30</option>
+                        <option value="30-60">$30 - $60</option>
+                        <option value="60-100">$60 - $120</option>
+                        <option value="100-500">$120+</option>
+                    </select>
+                </div>
+                <div class="sort-group">
+                    <select id="sortSelect">
+                        <option value="default">Saralash: Odatiy</option>
+                        <option value="low-high">Narx: Arzondan Qimmatga</option>
+                        <option value="high-low">Narx: Qimmatdan Arzonga</option>
+                        <option value="rating">Eng Yuqori Reyting</option>
+                        <option value="newest">Eng Yangilari</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Gullar Grid -->
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- DAVLATLAR BO'LIMI -->
+    <section class="section countries-section" id="countries">
+        <div class="container">
+            <div class="section-header">
+                <h2>Davlatlar Bo'yicha Tanlang</h2>
+                <p>Dunyoning eng yaxshi plantatsiyalaridan yetishtirilgan gullar</p>
+            </div>
+            <div class="countries-slider" id="countriesSlider"></div>
+        </div>
+    </section>
+
+    <!-- MAXSUS TAKLIFLAR -->
+    <section class="section promo-section">
+        <div class="container promo-banner-box">
+            <div class="promo-text">
+                <span class="badge-tag">Maxsusaksiya</span>
+                <h2>Tug'ilgan Kun Buketlariga 30% Chegirma</h2>
+                <p>Niderlandiya atirgullari va mavsumiy gullardan iborat eksklyuziv sovg'a to'plamlari.</p>
+                <a href="#shop" class="btn-pink">Chegirmalarni Ko'rish</a>
+            </div>
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=80" alt="Luxury Flower Promo">
+            </div>
+        </div>
+    </section>
+
+    <!-- BIZ HAQIMIZDA -->
+    <section class="section about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80" alt="About Flower World">
+            </div>
+            <div class="about-content">
+                <h2>FLOWER WORLD Haqida</h2>
+                <p>Biz dunyoning 28 ta davlatidagi eng yirik va sifatli gul plantatsiyalari bilan ishlaymiz. Har bir buket professional floristlerimiz tomonidan sevgi va e'tibor bilan tayyorlanadi.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-spa"></i>
+                        <div>
+                            <h4>100% Original Gullar</h4>
+                            <p>Gullar maxsus termal qutilarda mutlaqo yangi va original holatda yetkaziladi.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <div>
+                            <h4>Tezkor Yetkazib Berish</h4>
+                            <p>Buyurtma berilganidan keyin 2 soat ichida manzilga yetkazamiz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALOQA -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Biz bilan bog'laning</h2>
+                <p>Savollaringiz bormi? Floristlarimiz sizga yordam berishdan mamnun.</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Elektron pochtangiz" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Xabaringiz..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-pink">Xabarni yuborish</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item"><i class="fa-solid fa-location-dot"></i> <span>Amsterdam, Niderlandiya & Toshkent, O'zbekiston</span></div>
+                    <div class="info-item"><i class="fa-solid fa-phone"></i> <span>+998 71 300 00 00</span></div>
+                    <div class="info-item"><i class="fa-solid fa-envelope"></i> <span>support@flowerworld.com</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo"><i class="fa-solid fa-seedling"></i> FLOWER <span>WORLD</span></a>
+                <p>Xalqaro hashamatli gullar va buketlar internet-do'koni.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="#home">Asosiy</a></li>
+                    <li><a href="#shop">Gullar</a></li>
+                    <li><a href="#categories">Kategoriyalar</a></li>
+                    <li><a href="#countries">Davlatlar</a></li>
+                    <li><a href="#about">Biz Haqimizda</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#shop">Atirgullar</a></li>
+                    <li><a href="#shop">Lalalar</a></li>
+                    <li><a href="#shop">Orxideyalar</a></li>
+                    <li><a href="#shop">Pionlar</a></li>
+                    <li><a href="#shop">Hashamatli Buketlar</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Mijozlarga Xizmat</h4>
+                <ul>
+                    <li><a href="#">Yetkazib Berish Shartlari</a></li>
+                    <li><a href="#">To'lov Usullari</a></li>
+                    <li><a href="#">Gul Parvarishlash Qoidalari</a></li>
+                    <li><a href="#">Maxfiylik Siyosati</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FLOWER WORLD. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- TEPAGA QAYTISH TUGMASI -->
+    <button class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- SAVATCHA MODALI -->
+    <div class="modal cart-modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sizning Savatchangiz</h3>
+                <button class="close-modal" id="closeCartModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" id="cartModalBody"></div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <span>Jami:</span>
+                    <span id="cartTotalPrice">$0.00</span>
+                </div>
+                <button class="btn-pink checkout-btn" id="checkoutBtn">Buyurtma Berish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEVIMLILAR MODALI -->
+    <div class="modal wishlist-modal" id="wishlistModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sevimlilar Ro'yxati</h3>
+                <button class="close-modal" id="closeWishlistModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" id="wishlistModalBody"></div>
+        </div>
+    </div>
+
+    <!-- GUL TAFSILOTLARI MODALI -->
+    <div class="modal product-modal" id="productModal">
+        <div class="modal-content product-modal-content">
+            <button class="close-modal" id="closeProductModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="product-details-grid" id="productDetailsBody"></div>
+        </div>
+    </div>
+
+    <!-- KIRISH / RO'YXATDAN O'TISH MODALI -->
+    <div class="modal auth-modal" id="authModal">
+        <div class="modal-content auth-modal-content">
+            <button class="close-modal" id="closeAuthModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="auth-tabs">
+                <button class="tab-btn active" id="loginTabBtn">Kirish</button>
+                <button class="tab-btn" id="registerTabBtn">Ro'yxatdan o'tish</button>
+            </div>
+            
+            <form class="auth-form active" id="loginForm">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" required placeholder="user@example.com">
+                </div>
+                <div class="form-group password-group">
+                    <label>Parol</label>
+                    <input type="password" id="loginPassword" required placeholder="********">
+                    <i class="fa-solid fa-eye toggle-password" id="toggleLoginPass"></i>
+                </div>
+                <button type="submit" class="btn-pink">Kirish</button>
+            </form>
+
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label>To'liq Ism</label>
+                    <input type="text" id="regName" required placeholder="Ism Familiya">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="regEmail" required placeholder="user@example.com">
+                </div>
+                <div class="form-group password-group">
+                    <label>Parol</label>
+                    <input type="password" id="regPassword" required placeholder="********">
+                    <i class="fa-solid fa-eye toggle-password" id="toggleRegPass"></i>
+                </div>
+                <div class="form-group password-group">
+                    <label>Parolni Tasdiqlang</label>
+                    <input type="password" id="regConfirmPassword" required placeholder="********">
+                </div>
+                <button type="submit" class="btn-pink">Ro'yxatdan O'tish</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
